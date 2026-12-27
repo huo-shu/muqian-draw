@@ -2,7 +2,9 @@
 
 活动开始前，把 `index.html` 拷到主持电脑。断开网络，双击打开，就能用。适合年会、团建和分享会的免费互动。
 
-**[打开 index.html](./index.html)，点右上角的 Download raw file 下载**　·　[下载项目 ZIP](https://github.com/huo-shu/muqian-draw/archive/refs/heads/main.zip)　·　[爱发电上的幕前工具箱](https://ifdian.net/a/muqiantools)
+**[直接下载离线版 HTML](https://github.com/huo-shu/muqian-draw/releases/download/v1.0.0/muqian-draw.html)**　·　[版本说明](https://github.com/huo-shu/muqian-draw/releases/tag/v1.0.0)　·　[下载项目 ZIP](https://github.com/huo-shu/muqian-draw/archive/refs/heads/main.zip)
+
+改标题、切换三套预设配色和导出记录都免费。需要把活动主色和标志做进文件，可查看[单场主题定制](https://ifdian.net/item/3bc59370021411f2be7d525400c8052f)。请先在爱发电站内确认交期，无需提供参会名单。
 
 ## 开场前 3 分钟
 
